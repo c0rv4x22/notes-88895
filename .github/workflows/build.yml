@@ -1,0 +1,9 @@
+name: build
+on: push
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "key length ${#KEY}"
+        env:
+          KEY: ${{ secrets.NOTES_KEY }}
